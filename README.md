@@ -19,7 +19,7 @@ Built by two people who got tired of paying for editing software to make short-f
 | --- | --- |
 | Timeline editing | ✅ Working |
 | Transitions & effects | ✅ Working |
-| AI editing | ✅ Working |
+| AI editing | ERROR! (gonna be up as soon as possible |
 | Export settings | 🚧 In progress |
 | Desktop app | 🚧 Coming soon |
 
@@ -27,19 +27,7 @@ Built by two people who got tired of paying for editing software to make short-f
 
 ### Requirements
 
-- [Node.js](https://nodejs.org) `[version]`
 - A modern browser (Chrome, Firefox, Safari, Edge)
-
-### Installation
-
-```bash
-git clone https://github.com/[your-username]/izzycut.git
-cd izzycut
-npm install
-npm run dev
-```
-
-Then open `http://localhost:[port]` in your browser.
 
 ### API key
 
@@ -80,9 +68,9 @@ git push origin feature/your-feature
 
 ## Links
 
-- Website: `[url]`
-- TikTok: [@izzycut](https://tiktok.com/@izzycut)
+
+- TikTok: [@izzycut](https://tiktok.com/@izzycuteditor)
 
 ---
 
-Built with `[love / caffeine / stubbornness]` by `[name]` and `[name]`.
+Built with `[love / caffeine / stubbornness]` by `[Izzy (me)]` and `[Flinq (my bestfriend]`.
