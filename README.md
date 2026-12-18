@@ -19,8 +19,8 @@ Built by two people who got tired of paying for editing software to make short-f
 | --- | --- |
 | Timeline editing | ✅ Working |
 | Transitions & effects | ✅ Working |
-| AI editing | ERROR! (gonna be up as soon as possible |
-| Export settings | 🚧 In progress |
+| AI editing | ✅ Working |
+| Export settings | ✅ Working |
 | Desktop app | 🚧 Coming soon |
 
 ## Getting started
@@ -47,10 +47,8 @@ Your key stays on your machine. Nothing is sent to our servers.
 
 ## Roadmap
 
-- [ ] Export format selection
-- [ ] Resolution and frame rate presets
 - [ ] Desktop app
-- [ ] `[your next feature]`
+- [ ] `[Auto background removal]`
 
 ## Contributing
 
@@ -62,9 +60,6 @@ git commit -m "add your feature"
 git push origin feature/your-feature
 ```
 
-## License
-
-`[MIT / Apache 2.0 / proprietary]` — this determines whether people can fork and reuse your code, so decide before you publish.
 
 ## Links
 
